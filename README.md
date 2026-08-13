@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am 3rd Year Data Science student<br>I am frequently working on my skills and improving my skills<br>
+I am 4th Year Data Science student<br>I am frequently working on my skills and improving my skills<br>
 
 
 ## 🌐 Socials:
